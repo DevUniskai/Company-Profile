@@ -26,35 +26,31 @@
     {
       "title": "fly (Ticketing)",
       "slug": "fly",
-      "description":"We assist in booking domestic and international flight tickets smoothly.",
+      "description": "We assist in booking domestic and international flight tickets smoothly.",
       "items": [
         {
           "name": "Duden",
           "phone": "6285297488822"
         },
         {
+          "name": "Jane",
+          "phone": "6285365200800"
+        },
+        {
           "name": "Zepha",
           "phone": "6285355765776"
-        },
-        {
-          "name": "Dini",
-          "phone": "6282129904869"
-        },
-        {
-          "name": "Dewi",
-          "phone": "6281283215788"
         },
         {
           "name": "Jovanda",
           "phone": "6282365558008"
         },
         {
-          "name": "Ferdi",
-          "phone": "628137205007"
+          "name": "Dewi",
+          "phone": "6281283215788"
         },
         {
-          "name": "Ingrid (Domestik)",
-          "phone": "6282261863549"
+          "name": "Ferdi",
+          "phone": "628137205007"
         }
       ]
     },
@@ -93,7 +89,15 @@
         {
           "name": "Mulia",
           "phone": "6282295998311"
-        },        
+        },
+        {
+          "name": "Vena",
+          "phone": "6285371532136"
+        },
+        {
+          "name": "Stephanie",
+          "phone": "628211806964"
+        },
         {
           "name": "Steven",
           "phone": "6282276384763"
@@ -113,16 +117,19 @@
         {
           "name": "Ima",
           "phone": "6281283210688"
-        },        
+        },
         {
           "name": "Tubagus (Jakarta)",
-          "phone": "6287761706656"
+          "phone": "628137160813"
+        },
+        {
+          "name": "Denio (Jakarta)",
+          "phone": "628211911959"
         },
         {
           "name": "Rika (Insurance & Paspor)",
           "phone": "6282336841445"
         }
-        
       ]
     },
     {
@@ -178,11 +185,11 @@
     {
       "title": "play (Attraction)",
       "slug": "play",
-      "description":"Book attractions, transport, and tickets to complete your travel experience.",
+      "description": "Book attractions, transport, and tickets to complete your travel experience.",
       "items": [
         {
           "name": "Alya",
-          "phone": "6282230025460"        
+          "phone": "6282230025460"
         },
         {
           "name": "Felix",
